@@ -7,6 +7,8 @@ layout: default
 
 A list of some talk I gave:
 
+- December 2026 - [ICSOC26](https://icsoc2026.it.p.lodz.pl/): Legato: A Component Model to Decouple Application Assembly from Nested and Heterogeneous Deployments ([slides]({{ site.url }}/downloads/slides/icsoc26-legato.pdf))
+
 - Septembre 2026 - Rencontres du PEPR Cloud: "So, you want to do experiments on the Cloud?" ([slides]({{ site.url }}/downloads/slides/rencontres_pepr_cloud26-guilloteau.pdf))
 
 - September 2026 - Journées Taranis: Legato: A Component Model to Decouple Application Assembly from Nested and Heterogeneous Deployments ([slides]({{ site.url }}/downloads/slides/taranis26-legato.pdf))
